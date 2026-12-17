@@ -16,7 +16,7 @@ I also build software with AI agents using a structured workflow (spec, plan, TD
 
 <br>
 
-<img src="assets/terminal.svg" alt="Terminal: whoami, hugo. Focus: networking, infrastructure as code, CI/CD, Kubernetes, GitOps." width="100%">
+<img src="assets/terminal.svg" alt="Terminal: whoami, hugo. Focus: networking, infrastructure as code, CI/CD, cloud, GitOps." width="100%">
 
 </div>
 
