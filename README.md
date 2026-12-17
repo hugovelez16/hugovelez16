@@ -29,9 +29,9 @@ I also build software with AI agents using a structured workflow (spec, plan, TD
 ## Featured projects
 
 <div align="center">
-<a href="https://pisos.vesotel.com"><img src="assets/project-portal-pisos.svg" alt="Portal Pisos: SaaS for landlords to manage tenants, leases, utilities and income and expenses. Next.js, Drizzle, PostgreSQL. Live at pisos.vesotel.com." width="100%"></a>
+<a href="https://github.com/hugovelez16/portal-pisos"><img src="assets/project-portal-pisos.svg" alt="Portal Pisos: SaaS for landlords to manage tenants, leases, utilities and income and expenses. Next.js, Drizzle, PostgreSQL. Live in production." width="100%"></a>
 <br>
-<a href="https://hugovelez.vesotel.com"><img src="assets/project-ski-vesotel.svg" alt="Ski Vesotel: multi-tenant work-log management platform with two-factor authentication and user impersonation. FastAPI, Next.js, Komodo." width="100%"></a>
+<a href="https://github.com/hugovelez16/saas-ski-portal"><img src="assets/project-ski-vesotel.svg" alt="Ski Vesotel: multi-tenant work-log management platform with two-factor authentication and user impersonation. FastAPI, Next.js, Komodo." width="100%"></a>
 <br>
 <a href="https://hugovelez.vesotel.com"><img src="assets/project-homelab.svg" alt="Homelab: Proxmox cluster with a segmented MikroTik network, GitOps services deployed through Komodo, and a kubeadm-built Kubernetes cluster provisioned with Ansible." width="100%"></a>
 </div>
